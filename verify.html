@@ -1,16 +1,16 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="mark.png">
 <title>Verify ledger | JQ Freeman</title><meta name="description" content="Machine-generated research with auditable sources and forward tests.">
 <link rel="stylesheet" href="style.css"><link rel="alternate" type="application/atom+xml" href="atom.xml"></head>
-<body><header><a class="brand" href="index.html"><i></i>JQ Freeman</a><nav>
-<a href="index.html">Research</a> <a href="scorecard.html">Scorecard</a> <a href="method.html">Method</a> <a href="status.html">Status</a></nav></header>
+<body><header><div class="bar"><a class="brand" href="index.html"><img src="mark.png" width="44" height="38" alt="">JQ Freeman</a><nav><a href="index.html">Research</a> <a href="scorecard.html">Scorecard</a> <a aria-current="page" href="method.html">Method</a> <a href="status.html">Status</a></nav></div></header>
 <main><section><h1>Verify the research record</h1>
-<p><code>Ledger head: 90fa1702418b073ff8f231f7f8d5d6d97d6e7ce3670f0de872df76316ff8b9c2</code><br><code>Engine revision: cee7b575ce26c4267a7c6c66c91fd66945e8d62a</code></p>
+<p><code>Ledger head: 90fa1702418b073ff8f231f7f8d5d6d97d6e7ce3670f0de872df76316ff8b9c2</code><br><code>Engine revision: 1186ea76281c116b0fb0ad94af5893aa8b6b2591</code></p>
 <ol><li>Save this checkpoint independently, with the date. Download the <a href="claims.jsonl">public event log</a>.</li>
 <li>Starting with 64 zeros, read each UTF-8 line as a JSON object. Check that <code>previous</code> equals the last accepted hash. Remove only <code>hash</code> and keep its value for comparison.</li>
 <li>Serialize the remaining object with Python 3 JSON defaults except sorted keys, no spaces between values or fields, and no non-finite numbers. Exact options: <code>sort_keys=True, separators=(',', ':'), ensure_ascii=True, allow_nan=False</code>. Hash the UTF-8 bytes without a trailing newline with SHA-256. The lowercase hex digest must equal the saved hash. Use that digest for the next line.</li>
 <li>Compare the last digest to the ledger head above. Check that earlier saved checkpoints occur in order. Compare each source's original response bytes with the SHA-256 and retrieval time on its note; later responses can change.</li></ol>
 <p>The chain checks consistency, not authorship. An attacker who rewrites both the site and log can replace this checkpoint. Keep an independent copy. The private engine and original note JSON are not published; note digests are commitments, not hashes of the HTML.</p></section></main><footer><div>© 2026 JQ Freeman. All rights reserved. &nbsp; / &nbsp; <a href="atom.xml">Atom feed</a> &nbsp; / &nbsp; <a href="verify.html">Verify ledger</a></div>
 <p>Impersonal, machine-generated general research. Not investment advice. Data may be delayed or incomplete.</p>
-<a href="https://www.perplexity.ai/computer">Built with Perplexity Computer</a></footer></body></html>
+<a href="https://www.perplexity.ai/computer">Built with Perplexity Computer</a> &nbsp; / &nbsp; <a href="font-licenses.txt">Font licenses</a></footer></body></html>
