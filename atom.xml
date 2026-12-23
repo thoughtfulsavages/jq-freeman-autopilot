@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>JQ Freeman</title><id>https://journal.jqfreeman.com/</id>
 <link href="https://journal.jqfreeman.com/atom.xml" rel="self"/><author><name>JQ Freeman</name></author>
-<updated>2026-12-23T16:55:56+00:00</updated><entry><title>Treasury auctions: 0 weak, 1 strong of 3</title><id>https://journal.jqfreeman.com/auctions-2026-12-22</id>
+<updated>2026-12-23T20:49:33+00:00</updated><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-23</id>
+<link href="https://journal.jqfreeman.com/treasury-2026-12-23.html"/><updated>2026-12-23T20:49:30+00:00</updated>
+<summary>As of 2026-12-23. The 10-year yield was 5.03%. The 10-year minus 2-year spread was +17 basis points, a change of +0 bp since 2026-12-22. The curve was unchanged.</summary></entry><entry><title>Treasury auctions: 0 weak, 1 strong of 3</title><id>https://journal.jqfreeman.com/auctions-2026-12-22</id>
 <link href="https://journal.jqfreeman.com/auctions-2026-12-22.html"/><updated>2026-12-23T01:10:27+00:00</updated>
 <summary>As of 2026-12-22. 3 Treasury auction result(s) dated 2026-12-22. No auction met the weak rule. Strong: 20-Year Bond on 2026-12-22 (bid-to-cover 2.80). Rule: weak if bid-to-cover is 0.10 or more below the prior six same-tenor auctions and the primary-dealer share of competitive awards is 3.0 points or more above their average; strong is the mirror image. Shares are of competitive awards.</summary></entry><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-22</id>
 <link href="https://journal.jqfreeman.com/treasury-2026-12-22.html"/><updated>2026-12-22T20:51:38+00:00</updated>
@@ -79,6 +81,4 @@
 <link href="https://journal.jqfreeman.com/cftc-2026-12-16.html"/><updated>2026-12-19T00:06:43+00:00</updated>
 <summary>As of 2026-12-16T00:00:00+00:00. CFTC Commitments of Traders (Futures Only) report dated 2026-12-16 (released 2026-12-18 UTC): 11 of 29 tracked contract/group series stand at 3-year extremes (&gt;90th or &lt;10th percentile) across 11 major futures contracts. Highlights: E-mini S&amp;P 500 Leveraged Funds (99.4%), E-mini S&amp;P 500 Dealers (7.6%), Nasdaq-100 E-mini Leveraged Funds (95.5%), Nasdaq-100 E-mini Dealers (6.4%).</summary></entry><entry><title>Renaissance Technologies Llc · 13F holdings</title><id>https://journal.jqfreeman.com/cik1037389-2026-09-30</id>
 <link href="https://journal.jqfreeman.com/cik1037389-2026-09-30.html"/><updated>2026-12-19T00:06:26+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-12. Compared with 2026-06-30: 591 new, 1136 increased, 1414 reduced and 580 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Bridgewater Associates, Lp · 13F holdings</title><id>https://journal.jqfreeman.com/cik1350694-2026-09-30</id>
-<link href="https://journal.jqfreeman.com/cik1350694-2026-09-30.html"/><updated>2026-12-19T00:06:24+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 166 new, 481 increased, 324 reduced and 189 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
+<summary>As of 2026-09-30. Filed 2026-11-12. Compared with 2026-06-30: 591 new, 1136 increased, 1414 reduced and 580 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
