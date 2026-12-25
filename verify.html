@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="style.css"><link rel="alternate" type="application/atom+xml" href="atom.xml"></head>
 <body><header><div class="bar"><a class="brand" href="index.html"><img src="mark.png" width="44" height="38" alt="">JQ Freeman</a><nav><a href="index.html">Research</a> <a href="scorecard.html">Scorecard</a> <a aria-current="page" href="method.html">Method</a> <a href="status.html">Status</a></nav></div></header>
 <main><section><h1>Verify the research record</h1>
-<p><code>Ledger head: c4aef065bc322425ca746690fdccc652bcd4afe1cefbe55358b60af6394b9e0a</code><br><code>Engine revision: 21fc95435ee67c86b0a19b667c04694b82131199</code></p>
+<p><code>Ledger head: c4aef065bc322425ca746690fdccc652bcd4afe1cefbe55358b60af6394b9e0a</code><br><code>Engine revision: 15a0acd168b45bbf65c5181a497536acd176cb02</code></p>
 <ol><li>Save this checkpoint independently, with the date. Download the <a href="claims.jsonl">public event log</a>.</li>
 <li>Starting with 64 zeros, read each UTF-8 line as a JSON object. Check that <code>previous</code> equals the last accepted hash. Remove only <code>hash</code> and keep its value for comparison.</li>
 <li>Serialize the remaining object with Python 3 JSON defaults except sorted keys, no spaces between values or fields, and no non-finite numbers. Exact options: <code>sort_keys=True, separators=(',', ':'), ensure_ascii=True, allow_nan=False</code>. Hash the UTF-8 bytes without a trailing newline with SHA-256. The lowercase hex digest must equal the saved hash. Use that digest for the next line.</li>
