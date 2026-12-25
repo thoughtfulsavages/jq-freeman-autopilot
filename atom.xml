@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>JQ Freeman</title><id>https://journal.jqfreeman.com/</id>
 <link href="https://journal.jqfreeman.com/atom.xml" rel="self"/><author><name>JQ Freeman</name></author>
-<updated>2026-12-24T20:48:24+00:00</updated><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-24</id>
+<updated>2026-12-25T01:08:58+00:00</updated><entry><title>Treasury auctions: 0 weak, 1 strong of 2</title><id>https://journal.jqfreeman.com/auctions-2026-12-24</id>
+<link href="https://journal.jqfreeman.com/auctions-2026-12-24.html"/><updated>2026-12-25T01:08:52+00:00</updated>
+<summary>As of 2026-12-24. 2 Treasury auction result(s) dated 2026-12-24. No auction met the weak rule. Strong: 8-Week Bill on 2026-12-24 (bid-to-cover 3.07). Rule: weak if bid-to-cover is 0.10 or more below the prior six same-tenor auctions and the primary-dealer share of competitive awards is 3.0 points or more above their average; strong is the mirror image. Shares are of competitive awards.</summary></entry><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-24</id>
 <link href="https://journal.jqfreeman.com/treasury-2026-12-24.html"/><updated>2026-12-24T20:48:23+00:00</updated>
 <summary>As of 2026-12-24. The 10-year yield was 5.04%. The 10-year minus 2-year spread was +19 basis points, a change of +2 bp since 2026-12-23. The curve steepened for 1 sessions.</summary></entry><entry><title>Insider purchases · 30-day Form 4 clusters</title><id>https://journal.jqfreeman.com/insiders-2026-12-23</id>
 <link href="https://journal.jqfreeman.com/insiders-2026-12-23.html"/><updated>2026-12-24T01:08:02+00:00</updated>
@@ -79,6 +81,4 @@
 <link href="https://journal.jqfreeman.com/cik1484148-2026-09-30.html"/><updated>2026-12-19T00:07:26+00:00</updated>
 <summary>As of 2026-09-30. Filed 2026-11-13. Compared with 2026-06-30: 1 new, 13 increased, 21 reduced and 2 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Duquesne Family Office Llc · 13F holdings</title><id>https://journal.jqfreeman.com/cik1536411-2026-09-30</id>
 <link href="https://journal.jqfreeman.com/cik1536411-2026-09-30.html"/><updated>2026-12-19T00:07:24+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 17 new, 16 increased, 15 reduced and 43 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Gotham Asset Management, Llc · 13F holdings</title><id>https://journal.jqfreeman.com/cik1510387-2026-09-30</id>
-<link href="https://journal.jqfreeman.com/cik1510387-2026-09-30.html"/><updated>2026-12-19T00:06:50+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 187 new, 986 increased, 506 reduced and 117 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
+<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 17 new, 16 increased, 15 reduced and 43 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
