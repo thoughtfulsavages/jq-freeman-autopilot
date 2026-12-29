@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>JQ Freeman</title><id>https://journal.jqfreeman.com/</id>
 <link href="https://journal.jqfreeman.com/atom.xml" rel="self"/><author><name>JQ Freeman</name></author>
-<updated>2026-12-29T16:56:29+00:00</updated><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-28</id>
+<updated>2026-12-29T20:51:20+00:00</updated><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-29</id>
+<link href="https://journal.jqfreeman.com/treasury-2026-12-29.html"/><updated>2026-12-29T20:51:18+00:00</updated>
+<summary>As of 2026-12-29. The 10-year yield was 5.07%. The 10-year minus 2-year spread was +22 basis points, a change of +3 bp since 2026-12-28. The curve steepened for 1 sessions.</summary></entry><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-28</id>
 <link href="https://journal.jqfreeman.com/treasury-2026-12-28.html"/><updated>2026-12-29T01:54:22+00:00</updated>
 <summary>As of 2026-12-28. The 10-year yield was 5.04%. The 10-year minus 2-year spread was +19 basis points, a change of +0 bp since 2026-12-24. The curve was unchanged.</summary></entry><entry><title>Treasury auctions: 4 result(s), none flagged</title><id>https://journal.jqfreeman.com/auctions-2026-12-28</id>
 <link href="https://journal.jqfreeman.com/auctions-2026-12-28.html"/><updated>2026-12-29T01:54:14+00:00</updated>
@@ -79,6 +81,4 @@
 <link href="https://journal.jqfreeman.com/cik1088875-2026-09-30.html"/><updated>2026-12-19T00:08:00+00:00</updated>
 <summary>As of 2026-09-30. Filed 2026-11-09. Compared with 2026-06-30: 18 new, 65 increased, 179 reduced and 13 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Kahn Brothers Group Inc · 13F holdings</title><id>https://journal.jqfreeman.com/cik1039565-2026-09-30</id>
 <link href="https://journal.jqfreeman.com/cik1039565-2026-09-30.html"/><updated>2026-12-19T00:07:53+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 3 new, 7 increased, 25 reduced and 3 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Millennium Management Llc · 13F holdings</title><id>https://journal.jqfreeman.com/cik1273087-2026-09-30</id>
-<link href="https://journal.jqfreeman.com/cik1273087-2026-09-30.html"/><updated>2026-12-19T00:07:39+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 649 new, 1486 increased, 1631 reduced and 437 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
+<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 3 new, 7 increased, 25 reduced and 3 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
