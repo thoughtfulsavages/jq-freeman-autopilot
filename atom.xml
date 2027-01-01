@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>JQ Freeman</title><id>https://journal.jqfreeman.com/</id>
 <link href="https://journal.jqfreeman.com/atom.xml" rel="self"/><author><name>JQ Freeman</name></author>
-<updated>2026-12-31T20:47:15+00:00</updated><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-31</id>
+<updated>2027-01-01T01:12:48+00:00</updated><entry><title>Treasury auctions: 2 result(s), none flagged</title><id>https://journal.jqfreeman.com/auctions-2026-12-31</id>
+<link href="https://journal.jqfreeman.com/auctions-2026-12-31.html"/><updated>2027-01-01T01:12:46+00:00</updated>
+<summary>As of 2026-12-31. 2 Treasury auction result(s) dated 2026-12-31. No auction met the weak rule. No auction met the strong rule. Rule: weak if bid-to-cover is 0.10 or more below the prior six same-tenor auctions and the primary-dealer share of competitive awards is 3.0 points or more above their average; strong is the mirror image. Shares are of competitive awards.</summary></entry><entry><title>Treasury curve: positive 2s10s spread</title><id>https://journal.jqfreeman.com/treasury-2026-12-31</id>
 <link href="https://journal.jqfreeman.com/treasury-2026-12-31.html"/><updated>2026-12-31T20:47:14+00:00</updated>
 <summary>As of 2026-12-31. The 10-year yield was 5.21%. The 10-year minus 2-year spread was +23 basis points, a change of +0 bp since 2026-12-30. The curve was unchanged.</summary></entry><entry><title>Insider purchases · 30-day Form 4 clusters</title><id>https://journal.jqfreeman.com/insiders-2026-12-31</id>
 <link href="https://journal.jqfreeman.com/insiders-2026-12-31.html"/><updated>2026-12-31T05:00:28+00:00</updated>
@@ -79,6 +81,4 @@
 <link href="https://journal.jqfreeman.com/cik1595888-2026-09-30.html"/><updated>2026-12-19T00:09:29+00:00</updated>
 <summary>As of 2026-09-30. Filed 2026-11-12. Compared with 2026-06-30: 1717 new, 1561 increased, 2121 reduced and 1782 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Aqr Capital Management Llc · 13F holdings</title><id>https://journal.jqfreeman.com/cik1167557-2026-09-30</id>
 <link href="https://journal.jqfreeman.com/cik1167557-2026-09-30.html"/><updated>2026-12-19T00:09:10+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 293 new, 2258 increased, 1390 reduced and 136 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry><entry><title>Point72 Asset Management, L.P. · 13F holdings</title><id>https://journal.jqfreeman.com/cik1603466-2026-09-30</id>
-<link href="https://journal.jqfreeman.com/cik1603466-2026-09-30.html"/><updated>2026-12-19T00:08:43+00:00</updated>
-<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 620 new, 659 increased, 608 reduced and 617 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
+<summary>As of 2026-09-30. Filed 2026-11-16. Compared with 2026-06-30: 293 new, 2258 increased, 1390 reduced and 136 exited. Largest absolute share changes shown. Missing lines count as zero; splits, amendments and identifier changes can distort comparisons.</summary></entry></feed>
